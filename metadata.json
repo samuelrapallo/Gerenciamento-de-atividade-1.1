@@ -1,0 +1,7 @@
+{
+  "name": "Gerenciador de Atividades Executivas",
+  "description": "Sistema para gestão de planilhas diárias com status de atividades, gráficos de desempenho e entrada de observações por voz.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
